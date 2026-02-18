@@ -47,6 +47,10 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
+    "linkedom": "^0.18.12",
     "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@gpoaudit/parser": "github:DevJCrystal/gpo-parser"
   }
 }

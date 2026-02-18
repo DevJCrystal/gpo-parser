@@ -17,7 +17,7 @@ export {
 	parseGpoXml,
 	parseGpoXmlBytes,
 	analyzeGpos,
-} from './parser';
+} from './parser.js';
 
 export type {
 	Gpo,
@@ -29,13 +29,13 @@ export type {
 	ConflictEntry,
 	Duplicate,
 	GpoSummary,
-} from './parser';
+} from './parser.js';
 
 // ─── Redaction ──────────────────────────────────────────────────────────────
 export {
 	redactString,
 	redactAudit,
-} from './redaction';
+} from './redaction.js';
 
 export type {
 	RedactedAudit,
@@ -44,16 +44,16 @@ export type {
 	RedactedDuplicate,
 	RedactedSetting,
 	RedactedGpoSummary,
-} from './redaction';
+} from './redaction.js';
 
 // ─── Compliance ─────────────────────────────────────────────────────────────
 export {
 	evaluateCompliance,
 	CATEGORY_ORDER,
-} from './compliance';
+} from './compliance.js';
 
 export type {
 	ComplianceRule,
 	ComplianceResult,
 	ComplianceSummary,
-} from './compliance';
+} from './compliance.js';

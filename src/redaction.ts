@@ -6,7 +6,7 @@
  * SIDs, account names, and internal hostnames never leave the browser.
  */
 
-import type { Audit, GpoSummary, Conflict, Duplicate, GpoSetting } from './parser';
+import type { Audit, GpoSummary, Conflict, Duplicate, GpoSetting } from './parser.js';
 
 export interface RedactedAudit {
 	total: number;

@@ -5,7 +5,7 @@
  * Runs entirely client-side — no external API calls.
  */
 
-import type { Audit } from './parser';
+import type { Audit } from './parser.js';
 
 // ─── Types ──────────────────────────────────────────────────────────────────
 
